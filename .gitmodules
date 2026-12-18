@@ -1,3 +1,9 @@
 [submodule "montegava.com"]
 	path = montegava.com
 	url = git@github.com:montegava/montegava.com.git
+[submodule "schilderwerken"]
+	path = schilderwerken
+	url = git@github.com:montegava/schilderwerken.git
+[submodule "badkamer_renovatie"]
+	path = badkamer_renovatie
+	url = git@github.com:montegava/badkamer_renovatie.git
