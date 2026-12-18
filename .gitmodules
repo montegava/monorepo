@@ -1,0 +1,3 @@
+[submodule "montegava.com"]
+	path = montegava.com
+	url = git@github.com:montegava/montegava.com.git
