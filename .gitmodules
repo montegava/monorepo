@@ -7,9 +7,12 @@
 [submodule "badkamer_renovatie"]
 	path = badkamer_renovatie
 	url = git@github.com:montegava/badkamer_renovatie.git
-[submodule "genderrevealideas"]
-	path = genderrevealideas
-	url = git@github.com:montegava/genderrevealideas.git
 [submodule "thecake.be"]
 	path = thecake.be
 	url = git@github.com:montegava/thecake.be.git
+[submodule "tortocake.com"]
+	path = tortocake.com
+	url = git@github.com:montegava/tortocake.com.git
+[submodule "genderideas.com"]
+	path = genderideas.com
+	url = git@github.com:montegava/genderideas.com.git
